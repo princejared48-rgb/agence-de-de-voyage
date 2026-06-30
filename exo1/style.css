@@ -1,0 +1,91 @@
+.corps{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(255, 0, 0);
+  
+}
+.landing{
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.jun{
+    text-align: center;
+      text-transform: uppercase;
+    color: white;
+    font-size: 15px;
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.accuiel{
+
+   width: 80%;
+    height: 80%;
+  margin: 1% 10% 5% 10%;
+     background-size: cover;
+       background-image: url(/image/OIP.webp);
+       display: flex;
+       align-items: end;
+       justify-content: end;
+   
+}
+.info{
+    height: 98%;
+    width: 45%;
+  padding: 0.5%;
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+.a{
+    color: red;
+}
+.debut{
+    padding: 5%;
+    font-size: 10px;
+    margin: 5%;
+   
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.FREEDOM{
+    margin: 16%;
+    color: white;
+    font-size: 35px;
+     margin-bottom: 0%;
+}
+.pr{
+    color: white;
+    margin: 5% 2% 0% 16%;
+    font-size: 15px;
+}
+input{
+    margin: 5% 2% 0% 16%;
+    width: 35%;
+    height: 7%;
+    background-color: red;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    border: none;
+}
+.juneteenth{
+    text-transform: uppercase;
+    color: white;
+     font-size: 10px;
+       margin: 5% 2% 0% 16%;
+}
+/* .DE{
+    margin-left: ;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+         width: 80%;
+    height: 80%;
+} */

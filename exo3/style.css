@@ -1,0 +1,267 @@
+   body{
+    width: 100vw;
+    height: 150vh;
+    font-family: poppins;
+   }
+   span{
+    color: orange;
+   }
+   header{
+  
+    display: flex;
+    width: 100%;
+    height: 5%;
+  
+  align-items: center;
+   }
+   .travel{
+    width: 30%;
+    
+    text-transform: capitalize;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 1.5%;
+    font-size:25px ;
+   }
+   a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+    font-size: 10px;
+   }
+   .a{
+    width: 70%;
+  
+    display: flex;
+    justify-content: space-around;
+
+    
+   }
+   .vo{
+
+     font-weight: bold;
+     text-transform: uppercase;
+    font-size: 70px;
+
+   }
+   .or{
+   
+text-decoration: none;
+    text-transform: uppercase;
+    font-size: 70px;
+   }
+   .orga{
+    width: 100%;
+
+    text-align: center;
+    background-size: cover;
+    height: 40%;
+    background-image: url(/image/assets/images/main.jpg);
+
+    animation: animation 10s linear infinite;
+   }
+   @keyframes animation {
+      0%{
+          background-image: url(/image/assets/images/main.jpg);
+
+         
+      }
+      50%{
+ background-image: url(/image/assets/images/steps-icon-1.png);
+
+      }
+      100%{
+ background-image: url(/image/assets/images/article-image-2\(1\).jpg);
+
+      }
+     
+      
+   }
+   .btn1{
+    width:5%;
+    height: 7%;
+   color: white;
+   border: none;
+    background-color: orange;
+   }
+   .part2{
+    display: flex;
+    height: 40%;
+    width: 100%;
+   
+   }
+   .p1{
+    padding: 5%;
+     row-gap: 10%;
+    flex-direction: column;
+     display: flex;
+    align-items: center;
+ justify-content: center;
+  
+    width: 33.34%;
+    text-align: center;
+
+
+
+   }
+   .p2{
+        padding: 5%;
+     row-gap: 10%;
+    flex-direction: column;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 33.33%;
+    text-align: center;
+   }
+   .p3{
+        padding: 5%;
+     row-gap: 10%;
+    flex-direction: column;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 33.33%;
+    text-align: center;
+   }
+    .part3{
+        width: 97.25%;
+        height: 30%;
+        background-color: gainsboro;
+        padding:3%  ;
+        padding-right: 0%;
+        display: flex;
+        gap: 2%;
+    }
+    .mt{
+      
+        color: gray;
+    }
+   .pt1{
+    border-radius: 10px;
+    width:45% ;
+    height:100% ;
+
+background-size: cover;
+background-image: url(/image/assets/images/article-image-1.jpg);
+   }
+   .pt2{
+    border-radius: 10px;
+     width:45% ;
+    height:100% ;
+    background-size: cover;
+    background-image: url(/image/assets/images/article-image-2.jpg);
+
+   }
+   .d1{
+ border-radius: 10px;
+ border-top-right-radius:0px ;
+ border-bottom-right-radius:0px ;
+    width: 30%;
+    height: 92%;
+    background-color: rgb(255, 255, 255,0.7);
+    text-align: center;
+     padding: 2%;
+   }
+   .d2{
+    border-radius: 10px;
+ border-top-right-radius:0px ;
+ border-bottom-right-radius:0px ;
+    background-color: rgb(255, 255, 255,0.7);
+    text-align: center;
+    width: 30%;
+    height: 92%;
+    padding: 2%;
+   }
+   .div1{
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: bold;
+   }
+   .div2{
+    text-transform: uppercase;
+    font-size: 25px;
+    font-weight: bold;
+   }
+   .btn2{
+    height: 10%;
+    width: 50%;
+    color: white;
+    background-color: orange;
+    border: none;
+   }
+   .mot{
+    font-size: 15px;
+    color: gray;
+   }
+   .part4{
+  
+    width: 96%;
+    height: 40%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    
+   }
+   .de1{
+    text-align: center;
+    font-size: 35px;
+   border-bottom: 2px solid aqua;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 25%;
+    margin: 1%;
+   }
+   .de2{
+    text-align: center;
+    font-size: 25px;
+    width: 100%;
+color: gray;
+   }
+   .de3{
+    width: 100%;
+    height: 10%;
+
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 1%;
+color: gray;
+font-weight: bold;
+
+   }
+   .btn3{
+    height: 50%;
+   }
+   .btn4{
+    height: 60%;
+    color: white;
+    background-color: aqua;
+    border: none;
+   }
+ 
+
+footer{
+    width: 100%;
+    height: 20%;
+    background-color: rgb(54, 54, 54);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+   .travel2{
+    width: 30%;
+    color: rgb(255, 255, 255);
+    text-transform: capitalize;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 1.5%;
+    font-size:30px ;
+    text-align: center;
+  
+   }
+   .fin{
+    color: white;
+
+   }
